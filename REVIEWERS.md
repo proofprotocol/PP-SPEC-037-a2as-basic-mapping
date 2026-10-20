@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: PP-SPEC-037: Proof of Efficacy Mapping to A2AS BASIC
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
