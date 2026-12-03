@@ -107,7 +107,7 @@ A2AS BASIC is external work. Its names, specifications, implementations, and exp
 
 At the time this mapping was prepared, an open-content license for all referenced A2AS BASIC specification material had not been independently verified. Accordingly, this mapping uses **reference-only treatment**: upstream concepts may be identified for interoperability, but upstream prose, diagrams, tables, or other expressive material should not be copied unless its applicable license permits that use.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 11. Versioning
 
